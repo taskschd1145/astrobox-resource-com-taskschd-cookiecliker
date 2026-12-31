@@ -25,41 +25,41 @@
       "version": "1.0.0",
       "file_name": "downloads/com.taskschd.cookiecliker.release.1.0.0.rpk",
       "versionCode": 1,
-      "sha256": "c2a4c77c0219cba7bb4c8472c192f5663d6e89f630265193a2f6a494c7fff717"
+      "sha256": "99a201ba939b031be188804a2c58230bba9fb68e466e1afd0a6f4b7fc1829009"
     },
     "xmrw5xring": {
       "version": "1.0.0",
       "file_name": "downloads/com.taskschd.cookiecliker.release.1.0.0.rpk",
       "versionCode": 1,
-      "sha256": "c2a4c77c0219cba7bb4c8472c192f5663d6e89f630265193a2f6a494c7fff717"
+      "sha256": "99a201ba939b031be188804a2c58230bba9fb68e466e1afd0a6f4b7fc1829009"
     },
     "xmb9p": {
       "version": "1.0.0",
       "file_name": "downloads/com.taskschd.cookiecliker.release.1.0.0.rpk",
       "versionCode": 1,
-      "sha256": "c2a4c77c0219cba7bb4c8472c192f5663d6e89f630265193a2f6a494c7fff717"
+      "sha256": "99a201ba939b031be188804a2c58230bba9fb68e466e1afd0a6f4b7fc1829009"
     },
     "xmrw6": {
       "version": "1.0.0",
       "file_name": "downloads/com.taskschd.cookiecliker.release.1.0.0.rpk",
       "versionCode": 1,
-      "sha256": "c2a4c77c0219cba7bb4c8472c192f5663d6e89f630265193a2f6a494c7fff717"
+      "sha256": "99a201ba939b031be188804a2c58230bba9fb68e466e1afd0a6f4b7fc1829009"
     },
     "xmb10p": {
       "version": "1.0.0",
       "file_name": "downloads/com.taskschd.cookiecliker.release.1.0.0.rpk",
       "versionCode": 1,
-      "sha256": "c2a4c77c0219cba7bb4c8472c192f5663d6e89f630265193a2f6a494c7fff717"
+      "sha256": "99a201ba939b031be188804a2c58230bba9fb68e466e1afd0a6f4b7fc1829009"
     }
   },
   "ext": {
     "enableAstroBoxCreatorFeatures": true,
     "resourceCryptoV2": {
-      "xmrw5": "c2a4c77c0219cba7bb4c8472c192f5663d6e89f630265193a2f6a494c7fff717",
-      "xmrw5xring": "c2a4c77c0219cba7bb4c8472c192f5663d6e89f630265193a2f6a494c7fff717",
-      "xmb9p": "c2a4c77c0219cba7bb4c8472c192f5663d6e89f630265193a2f6a494c7fff717",
-      "xmrw6": "c2a4c77c0219cba7bb4c8472c192f5663d6e89f630265193a2f6a494c7fff717",
-      "xmb10p": "c2a4c77c0219cba7bb4c8472c192f5663d6e89f630265193a2f6a494c7fff717"
+      "xmrw5": "99a201ba939b031be188804a2c58230bba9fb68e466e1afd0a6f4b7fc1829009",
+      "xmrw5xring": "99a201ba939b031be188804a2c58230bba9fb68e466e1afd0a6f4b7fc1829009",
+      "xmb9p": "99a201ba939b031be188804a2c58230bba9fb68e466e1afd0a6f4b7fc1829009",
+      "xmrw6": "99a201ba939b031be188804a2c58230bba9fb68e466e1afd0a6f4b7fc1829009",
+      "xmb10p": "99a201ba939b031be188804a2c58230bba9fb68e466e1afd0a6f4b7fc1829009"
     }
   }
 }
