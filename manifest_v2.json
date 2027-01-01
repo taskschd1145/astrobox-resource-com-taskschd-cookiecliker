@@ -23,147 +23,179 @@
   "links": [],
   "downloads": {
     "xmrw5": {
-      "version": "1.1.0",
-      "file_name": "downloads/com.taskschd.cookiecliker.release.1.1.0.rpk",
-      "versionCode": 5,
+      "version": "1.1.1",
+      "file_name": "downloads/com.taskschd.cookiecliker.release.1.1.1.rpk",
+      "versionCode": 6,
       "updatelogs": [
+        {
+          "version": "1.1.1",
+          "content": "-移除了对Kern的支持"
+        },
         {
           "version": "1.1.0",
           "content": "-新增对Kern的支持，支持的设备可在设置中开启\n-24 种循环订单、12 项研究、12 项永久糖块升级\n-研究和糖块升级取消固定等级上限，价格逐级翻倍\n-适配跑道屏、圆屏，重新调整按钮、字体和烤炉布局\n-32 项成就、4 个可持续升级的称号"
         }
       ],
-      "sha256": "01aa7407985b7d582b5ec508d56372b215824f302cc00feb2818a5f14836a56c"
+      "sha256": "aa1c59853f14b5064349b154c28c66208d9f35c534bdc45bcd63c84f4885d16d"
     },
     "xmrw5xring": {
-      "version": "1.1.0",
-      "file_name": "downloads/com.taskschd.cookiecliker.release.1.1.0.rpk",
-      "versionCode": 5,
+      "version": "1.1.1",
+      "file_name": "downloads/com.taskschd.cookiecliker.release.1.1.1.rpk",
+      "versionCode": 6,
       "updatelogs": [
+        {
+          "version": "1.1.1",
+          "content": "-移除了对Kern的支持"
+        },
         {
           "version": "1.1.0",
           "content": "-新增对Kern的支持，支持的设备可在设置中开启\n-24 种循环订单、12 项研究、12 项永久糖块升级\n-研究和糖块升级取消固定等级上限，价格逐级翻倍\n-适配跑道屏、圆屏，重新调整按钮、字体和烤炉布局\n-32 项成就、4 个可持续升级的称号"
         }
       ],
-      "sha256": "01aa7407985b7d582b5ec508d56372b215824f302cc00feb2818a5f14836a56c"
+      "sha256": "aa1c59853f14b5064349b154c28c66208d9f35c534bdc45bcd63c84f4885d16d"
     },
     "xmb9p": {
-      "version": "1.1.0",
-      "file_name": "downloads/com.taskschd.cookiecliker.release.1.1.0.rpk",
-      "versionCode": 5,
+      "version": "1.1.1",
+      "file_name": "downloads/com.taskschd.cookiecliker.release.1.1.1.rpk",
+      "versionCode": 6,
       "updatelogs": [
+        {
+          "version": "1.1.1",
+          "content": "-移除了对Kern的支持"
+        },
         {
           "version": "1.1.0",
           "content": "-新增对Kern的支持，支持的设备可在设置中开启\n-24 种循环订单、12 项研究、12 项永久糖块升级\n-研究和糖块升级取消固定等级上限，价格逐级翻倍\n-适配跑道屏、圆屏，重新调整按钮、字体和烤炉布局\n-32 项成就、4 个可持续升级的称号"
         }
       ],
-      "sha256": "01aa7407985b7d582b5ec508d56372b215824f302cc00feb2818a5f14836a56c"
+      "sha256": "aa1c59853f14b5064349b154c28c66208d9f35c534bdc45bcd63c84f4885d16d"
     },
     "xmrw6": {
-      "version": "1.1.0",
-      "file_name": "downloads/com.taskschd.cookiecliker.release.1.1.0.rpk",
-      "versionCode": 5,
+      "version": "1.1.1",
+      "file_name": "downloads/com.taskschd.cookiecliker.release.1.1.1.rpk",
+      "versionCode": 6,
       "updatelogs": [
+        {
+          "version": "1.1.1",
+          "content": "-移除了对Kern的支持"
+        },
         {
           "version": "1.1.0",
           "content": "-新增对Kern的支持，支持的设备可在设置中开启\n-24 种循环订单、12 项研究、12 项永久糖块升级\n-研究和糖块升级取消固定等级上限，价格逐级翻倍\n-适配跑道屏、圆屏，重新调整按钮、字体和烤炉布局\n-32 项成就、4 个可持续升级的称号"
         }
       ],
-      "sha256": "01aa7407985b7d582b5ec508d56372b215824f302cc00feb2818a5f14836a56c"
+      "sha256": "aa1c59853f14b5064349b154c28c66208d9f35c534bdc45bcd63c84f4885d16d"
     },
     "xmb10p": {
-      "version": "1.1.0",
-      "file_name": "downloads/com.taskschd.cookiecliker.release.1.1.0.rpk",
-      "versionCode": 5,
+      "version": "1.1.1",
+      "file_name": "downloads/com.taskschd.cookiecliker.release.1.1.1.rpk",
+      "versionCode": 6,
       "updatelogs": [
+        {
+          "version": "1.1.1",
+          "content": "-移除了对Kern的支持"
+        },
         {
           "version": "1.1.0",
           "content": "-新增对Kern的支持，支持的设备可在设置中开启\n-24 种循环订单、12 项研究、12 项永久糖块升级\n-研究和糖块升级取消固定等级上限，价格逐级翻倍\n-适配跑道屏、圆屏，重新调整按钮、字体和烤炉布局\n-32 项成就、4 个可持续升级的称号"
         }
       ],
-      "sha256": "01aa7407985b7d582b5ec508d56372b215824f302cc00feb2818a5f14836a56c"
+      "sha256": "aa1c59853f14b5064349b154c28c66208d9f35c534bdc45bcd63c84f4885d16d"
     },
     "xmb10": {
-      "version": "1.1.0",
-      "file_name": "downloads/com.taskschd.cookiecliker.release.1.1.0.rpk",
-      "versionCode": 5,
+      "version": "1.1.1",
+      "file_name": "downloads/com.taskschd.cookiecliker.release.1.1.1.rpk",
+      "versionCode": 6,
       "updatelogs": [
+        {
+          "version": "1.1.1",
+          "content": "-移除了对Kern的支持"
+        },
         {
           "version": "1.1.0",
           "content": "-新增对Kern的支持，支持的设备可在设置中开启\n-24 种循环订单、12 项研究、12 项永久糖块升级\n-研究和糖块升级取消固定等级上限，价格逐级翻倍\n-适配跑道屏、圆屏，重新调整按钮、字体和烤炉布局\n-32 项成就、4 个可持续升级的称号"
         }
       ],
-      "sha256": "01aa7407985b7d582b5ec508d56372b215824f302cc00feb2818a5f14836a56c"
+      "sha256": "aa1c59853f14b5064349b154c28c66208d9f35c534bdc45bcd63c84f4885d16d"
     },
     "xmb10nfc": {
-      "version": "1.1.0",
-      "file_name": "downloads/com.taskschd.cookiecliker.release.1.1.0.rpk",
-      "versionCode": 5,
+      "version": "1.1.1",
+      "file_name": "downloads/com.taskschd.cookiecliker.release.1.1.1.rpk",
+      "versionCode": 6,
       "updatelogs": [
+        {
+          "version": "1.1.1",
+          "content": "-移除了对Kern的支持"
+        },
         {
           "version": "1.1.0",
           "content": "-新增对Kern的支持，支持的设备可在设置中开启\n-24 种循环订单、12 项研究、12 项永久糖块升级\n-研究和糖块升级取消固定等级上限，价格逐级翻倍\n-适配跑道屏、圆屏，重新调整按钮、字体和烤炉布局\n-32 项成就、4 个可持续升级的称号"
         }
       ],
-      "sha256": "01aa7407985b7d582b5ec508d56372b215824f302cc00feb2818a5f14836a56c"
+      "sha256": "aa1c59853f14b5064349b154c28c66208d9f35c534bdc45bcd63c84f4885d16d"
     },
     "xmb11": {
-      "version": "1.1.0",
-      "file_name": "downloads/com.taskschd.cookiecliker.release.1.1.0.rpk",
-      "versionCode": 5,
+      "version": "1.1.1",
+      "file_name": "downloads/com.taskschd.cookiecliker.release.1.1.1.rpk",
+      "versionCode": 6,
       "updatelogs": [
+        {
+          "version": "1.1.1",
+          "content": "-移除了对Kern的支持"
+        },
         {
           "version": "1.1.0",
           "content": "-新增对Kern的支持，支持的设备可在设置中开启\n-24 种循环订单、12 项研究、12 项永久糖块升级\n-研究和糖块升级取消固定等级上限，价格逐级翻倍\n-适配跑道屏、圆屏，重新调整按钮、字体和烤炉布局\n-32 项成就、4 个可持续升级的称号"
         }
       ],
-      "sha256": "01aa7407985b7d582b5ec508d56372b215824f302cc00feb2818a5f14836a56c"
+      "sha256": "aa1c59853f14b5064349b154c28c66208d9f35c534bdc45bcd63c84f4885d16d"
     },
     "xmb11nfc": {
-      "version": "1.1.0",
-      "file_name": "downloads/com.taskschd.cookiecliker.release.1.1.0.rpk",
-      "versionCode": 5,
+      "version": "1.1.1",
+      "file_name": "downloads/com.taskschd.cookiecliker.release.1.1.1.rpk",
+      "versionCode": 6,
       "updatelogs": [
+        {
+          "version": "1.1.1",
+          "content": "-移除了对Kern的支持"
+        },
         {
           "version": "1.1.0",
           "content": "-新增对Kern的支持，支持的设备可在设置中开启\n-24 种循环订单、12 项研究、12 项永久糖块升级\n-研究和糖块升级取消固定等级上限，价格逐级翻倍\n-适配跑道屏、圆屏，重新调整按钮、字体和烤炉布局\n-32 项成就、4 个可持续升级的称号"
         }
       ],
-      "sha256": "01aa7407985b7d582b5ec508d56372b215824f302cc00feb2818a5f14836a56c"
+      "sha256": "aa1c59853f14b5064349b154c28c66208d9f35c534bdc45bcd63c84f4885d16d"
     },
     "xmws5": {
-      "version": "1.1.0",
-      "file_name": "downloads/com.taskschd.cookiecliker.release.1.1.0.rpk",
-      "versionCode": 5,
+      "version": "1.1.1",
+      "file_name": "downloads/com.taskschd.cookiecliker.release.1.1.1.rpk",
+      "versionCode": 6,
       "updatelogs": [
+        {
+          "version": "1.1.1",
+          "content": "-移除了对Kern的支持"
+        },
         {
           "version": "1.1.0",
           "content": "-新增对Kern的支持，支持的设备可在设置中开启\n-24 种循环订单、12 项研究、12 项永久糖块升级\n-研究和糖块升级取消固定等级上限，价格逐级翻倍\n-适配跑道屏、圆屏，重新调整按钮、字体和烤炉布局\n-32 项成就、4 个可持续升级的称号"
         }
       ],
-      "sha256": "01aa7407985b7d582b5ec508d56372b215824f302cc00feb2818a5f14836a56c"
+      "sha256": "aa1c59853f14b5064349b154c28c66208d9f35c534bdc45bcd63c84f4885d16d"
     }
   },
   "ext": {
     "enableAstroBoxCreatorFeatures": true,
-    "bundledResources": {
-      "recommended": [
-        {
-          "type": "resource",
-          "id": "kern"
-        }
-      ]
-    },
     "resourceCryptoV2": {
-      "xmrw5": "01aa7407985b7d582b5ec508d56372b215824f302cc00feb2818a5f14836a56c",
-      "xmrw5xring": "01aa7407985b7d582b5ec508d56372b215824f302cc00feb2818a5f14836a56c",
-      "xmb9p": "01aa7407985b7d582b5ec508d56372b215824f302cc00feb2818a5f14836a56c",
-      "xmrw6": "01aa7407985b7d582b5ec508d56372b215824f302cc00feb2818a5f14836a56c",
-      "xmb10p": "01aa7407985b7d582b5ec508d56372b215824f302cc00feb2818a5f14836a56c",
-      "xmb10": "01aa7407985b7d582b5ec508d56372b215824f302cc00feb2818a5f14836a56c",
-      "xmb10nfc": "01aa7407985b7d582b5ec508d56372b215824f302cc00feb2818a5f14836a56c",
-      "xmb11": "01aa7407985b7d582b5ec508d56372b215824f302cc00feb2818a5f14836a56c",
-      "xmb11nfc": "01aa7407985b7d582b5ec508d56372b215824f302cc00feb2818a5f14836a56c",
-      "xmws5": "01aa7407985b7d582b5ec508d56372b215824f302cc00feb2818a5f14836a56c"
+      "xmrw5": "aa1c59853f14b5064349b154c28c66208d9f35c534bdc45bcd63c84f4885d16d",
+      "xmrw5xring": "aa1c59853f14b5064349b154c28c66208d9f35c534bdc45bcd63c84f4885d16d",
+      "xmb9p": "aa1c59853f14b5064349b154c28c66208d9f35c534bdc45bcd63c84f4885d16d",
+      "xmrw6": "aa1c59853f14b5064349b154c28c66208d9f35c534bdc45bcd63c84f4885d16d",
+      "xmb10p": "aa1c59853f14b5064349b154c28c66208d9f35c534bdc45bcd63c84f4885d16d",
+      "xmb10": "aa1c59853f14b5064349b154c28c66208d9f35c534bdc45bcd63c84f4885d16d",
+      "xmb10nfc": "aa1c59853f14b5064349b154c28c66208d9f35c534bdc45bcd63c84f4885d16d",
+      "xmb11": "aa1c59853f14b5064349b154c28c66208d9f35c534bdc45bcd63c84f4885d16d",
+      "xmb11nfc": "aa1c59853f14b5064349b154c28c66208d9f35c534bdc45bcd63c84f4885d16d",
+      "xmws5": "aa1c59853f14b5064349b154c28c66208d9f35c534bdc45bcd63c84f4885d16d"
     }
   }
 }
